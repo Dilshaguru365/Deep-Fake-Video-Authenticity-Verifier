@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+venv311/
+*.egg-info/
+
+# Environment
+.env
+
+# Database
+instance/
+
+# Uploads and generated files
+backend/uploads/
+backend/thumbnails/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Dataset (large, download separately)
+dataset/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
