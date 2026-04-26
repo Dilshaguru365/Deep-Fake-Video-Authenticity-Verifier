@@ -1,0 +1,277 @@
+﻿/* ============ DeepVerify Theme ============ */
+:root{
+  --bg1:#071024;
+  --bg2:#0a0f2c;
+  --card: rgba(255,255,255,0.06);
+  --card-border: rgba(255,255,255,0.10);
+  --text: rgba(255,255,255,0.92);
+  --muted: rgba(255,255,255,0.68);
+  --muted2: rgba(255,255,255,0.55);
+  --accent:#19b6ff;
+  --accent2:#0aa2e6;
+}
+
+.dv-body{
+  margin:0;
+  min-height:100vh;
+  background:
+    radial-gradient(1200px 700px at 50% 25%, rgba(25,182,255,0.12), transparent 55%),
+    radial-gradient(900px 500px at 50% 70%, rgba(0,165,255,0.08), transparent 60%),
+    linear-gradient(135deg, var(--bg2), var(--bg1));
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Subtle background grid like the screenshot */
+.dv-body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+  opacity:0.25;
+  pointer-events:none;
+}
+
+/* ============ Navbar ============ */
+.dv-nav{
+  position: sticky;
+  top:0;
+  z-index:10;
+  background: rgba(2,6,23,0.35);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.dv-nav-inner{
+  max-width: 1100px;
+  margin:0 auto;
+  padding: 14px 18px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.dv-brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.dv-logo{
+  width:28px;
+  height:28px;
+  display:grid;
+  place-items:center;
+  border-radius:8px;
+  background: rgba(25,182,255,0.10);
+  border: 1px solid rgba(25,182,255,0.25);
+}
+
+.dv-shield{
+  font-size:16px;
+  line-height:1;
+}
+
+.dv-brand-text{
+  font-weight:700;
+  letter-spacing:0.2px;
+}
+
+.dv-links{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.dv-link{
+  color: rgba(255,255,255,0.75);
+  text-decoration:none;
+  font-size:13px;
+  padding:6px 8px;
+  border-radius:8px;
+  transition: 0.2s ease;
+}
+
+.dv-link:hover{
+  color: var(--text);
+  background: rgba(255,255,255,0.06);
+}
+
+.dv-link-btn{
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.03);
+}
+
+.dv-link-btn:hover{
+  border-color: rgba(25,182,255,0.35);
+}
+
+/* ============ Hero ============ */
+.dv-hero{
+  padding: 70px 18px 40px;
+}
+
+.dv-hero-inner{
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align:center;
+}
+
+.dv-hero-icon{
+  width:52px;
+  height:52px;
+  margin: 0 auto 16px;
+  display:grid;
+  place-items:center;
+  border-radius: 18px;
+  background: rgba(25,182,255,0.08);
+  border: 1px solid rgba(25,182,255,0.25);
+  color: var(--accent);
+  font-size: 26px;
+}
+
+.dv-title{
+  font-weight:800;
+  font-size: 44px;
+  letter-spacing: 0.2px;
+  margin-bottom: 10px;
+}
+
+.dv-subtitle{
+  max-width: 620px;
+  margin: 0 auto 18px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.dv-primary-btn{
+  display:inline-block;
+  margin-top: 6px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, var(--accent), var(--accent2));
+  color: white;
+  font-weight: 600;
+  font-size: 13px;
+  text-decoration:none;
+  box-shadow: 0 10px 25px rgba(25,182,255,0.15);
+  transition: 0.2s ease;
+}
+
+.dv-primary-btn:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(25,182,255,0.18);
+}
+
+/* Feature mini cards row */
+.dv-feature-row{
+  margin: 28px auto 0;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.dv-mini-card{
+  width: 210px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+}
+
+.dv-mini-top{
+  font-weight:700;
+  color: rgba(25,182,255,0.95);
+  margin-bottom: 4px;
+}
+
+.dv-mini-bottom{
+  color: var(--muted2);
+  font-size: 12px;
+}
+
+/* ============ Section: How it works ============ */
+.dv-section{
+  padding: 50px 18px 70px;
+}
+
+.dv-section-inner{
+  max-width: 1100px;
+  margin:0 auto;
+}
+
+.dv-section-title{
+  text-align:center;
+  font-weight:700;
+  margin-bottom: 26px;
+}
+
+.dv-grid-2{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.dv-work-card{
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  padding: 22px 22px;
+  box-shadow: 0 14px 45px rgba(0,0,0,0.25);
+  min-height: 150px;
+}
+
+.dv-step{
+  width:26px;
+  height:26px;
+  display:grid;
+  place-items:center;
+  border-radius: 8px;
+  background: rgba(25,182,255,0.10);
+  border: 1px solid rgba(25,182,255,0.22);
+  color: rgba(25,182,255,0.95);
+  font-weight:700;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.dv-work-card h3{
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.dv-work-card p{
+  margin:0;
+  color: var(--muted2);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ============ Footer ============ */
+.dv-footer{
+  border-top: 1px solid rgba(255,255,255,0.08);
+  background: rgba(2,6,23,0.25);
+}
+
+.dv-footer-inner{
+  max-width:1100px;
+  margin:0 auto;
+  padding: 18px;
+  text-align:center;
+  color: rgba(255,255,255,0.60);
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 900px){
+  .dv-title{ font-size: 34px; }
+  .dv-grid-2{ grid-template-columns: 1fr; }
+  .dv-mini-card{ width: 260px; }
+}
