@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DeepVerify | Home</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+</head>
+
+<body class="dv-body">
+
+  <!-- NAVBAR -->
+  <nav class="dv-nav">
+    <div class="dv-nav-inner">
+      <div class="dv-brand">
+        <div class="dv-logo">
+          <span class="dv-shield">🛡️</span>
+        </div>
+        <span class="dv-brand-text">DeepVerify</span>
+      </div>
+
+      <div class="dv-links">
+        <a class="dv-link" href="/">Home</a>
+        <a class="dv-link" href="/dashboard">Dashboard</a>
+        <a class="dv-link dv-link-btn" href="/login">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="dv-hero">
+    <div class="dv-hero-inner">
+      <div class="dv-hero-icon">🛡️</div>
+      <h1 class="dv-title">Detect Deepfakes Instantly</h1>
+      <p class="dv-subtitle">
+        Advanced AI-powered detection to verify video authenticity in seconds.
+        Protect yourself from manipulated media.
+      </p>
+
+      <a href="/dashboard" class="dv-primary-btn">Upload Video Now</a>
+
+      <!-- Feature mini cards -->
+      <div class="dv-feature-row">
+        <div class="dv-mini-card">
+          <div class="dv-mini-top">✓ 85%+</div>
+          <div class="dv-mini-bottom">Accuracy Rate</div>
+        </div>
+        <div class="dv-mini-card">
+          <div class="dv-mini-top">⦿ Real-Time</div>
+          <div class="dv-mini-bottom">Detection</div>
+        </div>
+        <div class="dv-mini-card">
+          <div class="dv-mini-top">◍ Multi-Modal</div>
+          <div class="dv-mini-bottom">Analysis</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="dv-section">
+    <div class="dv-section-inner">
+      <h2 class="dv-section-title">How It Works</h2>
+
+      <div class="dv-grid-2">
+        <div class="dv-work-card">
+          <div class="dv-step">1</div>
+          <h3>Upload Your Video</h3>
+          <p>Simply drag and drop or select your video file. We support MP4, AVI, and MOV formats up to 500MB.</p>
+        </div>
+
+        <div class="dv-work-card">
+          <div class="dv-step">2</div>
+          <h3>AI Analysis</h3>
+          <p>Our advanced AI models analyze facial features, audio patterns, and lighting inconsistencies.</p>
+        </div>
+
+        <div class="dv-work-card">
+          <div class="dv-step">3</div>
+          <h3>Get Results</h3>
+          <p>Receive a detailed authenticity report with confidence scores and anomaly detection.</p>
+        </div>
+
+        <div class="dv-work-card">
+          <div class="dv-step">4</div>
+          <h3>Forensic Details</h3>
+          <p>Access detailed forensic reports with frame-by-frame analysis and exportable documentation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="dv-footer">
+    <div class="dv-footer-inner">
+      © 2026 DeepVerify, Advanced Deepfake Detection Technology.
+    </div>
+  </footer>
+
+</body>
+</html>

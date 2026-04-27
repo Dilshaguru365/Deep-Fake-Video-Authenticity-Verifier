@@ -1,0 +1,55 @@
+﻿body.login-body{
+background: linear-gradient(135deg,#0a0f2c,#071034);
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+color:white;
+font-family:Segoe UI;
+}
+
+.logo-area{
+text-align:center;
+margin-bottom:20px;
+}
+
+.login-card{
+width:400px;
+background:rgba(255,255,255,0.05);
+padding:35px;
+border-radius:12px;
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+}
+
+.login-card input{
+background:rgba(255,255,255,0.08);
+border:none;
+color:white;
+}
+
+.login-card input::placeholder{
+color:#aaa;
+}
+
+.login-btn{
+background:#1ea7ff;
+border:none;
+}
+
+.login-btn:hover{
+background:#0090e6;
+}
+
+.divider{
+text-align:center;
+margin:20px 0;
+color:#aaa;
+}
+
+.google-btn{
+background:transparent;
+border:1px solid rgba(255,255,255,0.2);
+color:white;
+}
