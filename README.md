@@ -79,3 +79,12 @@ Deepfake-Verifier/
 ---
 
 © 2026 DeepVerify — Advanced Deepfake Detection Technology
+
+## Security
+
+- All API endpoints protected with JWT Bearer tokens
+- Passwords hashed with Werkzeug PBKDF2
+- Ownership checks on every resource endpoint
+- Uploaded filenames sanitized with secure_filename
+- Secret keys loaded from environment variables
+- Auto-redirect to login on token expiry (401)
