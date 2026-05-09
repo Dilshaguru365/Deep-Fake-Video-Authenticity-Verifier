@@ -79,3 +79,25 @@ Deepfake-Verifier/
 ---
 
 © 2026 DeepVerify — Advanced Deepfake Detection Technology
+
+## Security
+
+- All API endpoints protected with JWT Bearer tokens
+- Passwords hashed with Werkzeug PBKDF2
+- Ownership checks on every resource endpoint
+- Uploaded filenames sanitized with secure_filename
+- Secret keys loaded from environment variables
+- Auto-redirect to login on token expiry (401)
+
+## Changelog
+
+### v0.3 (May 2026)
+- Profile page with name and password management
+- Re-analyze button for existing videos
+- Delete video with file cleanup
+- Password visibility toggle on login and register
+- Plain-English analysis report with risk levels
+- Per-frame anomaly line chart with Recharts
+- Dashboard stats cards
+- Video thumbnail preview in history
+- Auto logout on JWT expiry
